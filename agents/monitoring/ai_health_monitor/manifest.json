@@ -1,0 +1,10 @@
+{
+  "id": "ai-health-monitor-ai",
+  "name": "Ai Health Monitor AI",
+  "version": "1.0.0",
+  "role": "Ai Health Monitor",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

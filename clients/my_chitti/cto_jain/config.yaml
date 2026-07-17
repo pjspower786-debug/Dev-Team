@@ -1,0 +1,4 @@
+agent: jain-cto-ai
+model: claude-sonnet-5
+status: idle
+scoped_to: [hmis, school_erp, hotel_pms, vendorhub]

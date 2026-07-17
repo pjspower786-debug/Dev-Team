@@ -1,0 +1,4 @@
+agent: backup_disaster_ai
+model: claude
+status: idle
+capabilities: []

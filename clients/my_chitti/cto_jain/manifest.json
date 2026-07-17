@@ -1,0 +1,15 @@
+{
+  "id": "jain-cto-ai",
+  "name": "Jain",
+  "role": "CTO AI",
+  "version": "1.0.0",
+  "model": "claude-sonnet-5",
+  "owner": "my_chitti",
+  "engine": "core.leadership.cto",
+  "scope": "project_group",
+  "scoped_to_projects": ["hmis", "school_erp", "hotel_pms", "vendorhub"],
+  "tools": ["filesystem", "git", "orchestrator_control"],
+  "permissions": ["approve_architecture", "assign_work", "read_all"],
+  "dependencies": [],
+  "note": "Jain is My Chitti's property, not platform code. This manifest configures the platform's generic CTO AI engine (core/leadership/cto.py) into this specific named instance. See IDENTITY.md and clients/README.md."
+}

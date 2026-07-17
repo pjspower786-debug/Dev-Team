@@ -1,0 +1,4 @@
+agent: git_ai
+model: claude
+status: idle
+capabilities: []

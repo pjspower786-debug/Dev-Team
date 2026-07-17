@@ -1,0 +1,10 @@
+{
+  "id": "accessibility-ai",
+  "name": "Accessibility AI",
+  "version": "1.0.0",
+  "role": "Accessibility",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

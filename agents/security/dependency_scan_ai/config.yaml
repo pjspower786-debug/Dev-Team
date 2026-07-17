@@ -1,0 +1,4 @@
+agent: dependency_scan_ai
+model: claude
+status: idle
+capabilities: []

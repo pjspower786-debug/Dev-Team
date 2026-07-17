@@ -1,0 +1,10 @@
+{
+  "id": "devops-ai",
+  "name": "Devops AI",
+  "version": "1.0.0",
+  "role": "Devops",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

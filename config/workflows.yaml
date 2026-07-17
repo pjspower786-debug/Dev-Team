@@ -1,0 +1,8 @@
+# Maps workflow names to their YAML definitions in /workflows
+workflows:
+  new_feature: workflows/new_feature.yaml
+  bug_fix: workflows/bug_fix.yaml
+  api_change: workflows/api_change.yaml
+  deployment: workflows/deployment.yaml
+  plugin_install: workflows/plugin_install.yaml
+  security_patch: workflows/security_patch.yaml

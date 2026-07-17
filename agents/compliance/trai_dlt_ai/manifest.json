@@ -1,0 +1,10 @@
+{
+  "id": "trai-dlt-ai",
+  "name": "Trai Dlt AI",
+  "version": "1.0.0",
+  "role": "Trai Dlt",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

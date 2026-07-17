@@ -1,0 +1,4 @@
+agent: analytics_ai
+model: claude
+status: idle
+capabilities: []

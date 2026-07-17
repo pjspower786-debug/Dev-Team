@@ -1,0 +1,4 @@
+agent: localization_ai
+model: claude
+status: idle
+capabilities: []

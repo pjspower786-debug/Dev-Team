@@ -1,0 +1,13 @@
+{
+  "id": "api-test-ai",
+  "name": "Api Test AI",
+  "version": "1.0.0",
+  "role": "Api Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": [
+    "api-contract-ai",
+    "backend-ai"
+  ]
+}

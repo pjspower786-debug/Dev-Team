@@ -1,0 +1,13 @@
+{
+  "id": "integration-test-ai",
+  "name": "Integration Test AI",
+  "version": "1.0.0",
+  "role": "Integration Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": [
+    "backend-ai",
+    "frontend-ai"
+  ]
+}

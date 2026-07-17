@@ -1,0 +1,10 @@
+{
+  "id": "api-integration-ai",
+  "name": "Api Integration AI",
+  "version": "1.0.0",
+  "role": "Api Integration",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

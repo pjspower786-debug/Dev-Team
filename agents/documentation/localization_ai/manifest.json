@@ -1,0 +1,10 @@
+{
+  "id": "localization-ai",
+  "name": "Localization AI",
+  "version": "1.0.0",
+  "role": "Localization",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

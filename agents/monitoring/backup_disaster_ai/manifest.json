@@ -1,0 +1,10 @@
+{
+  "id": "backup-disaster-ai",
+  "name": "Backup Disaster AI",
+  "version": "1.0.0",
+  "role": "Backup Disaster",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

@@ -1,0 +1,4 @@
+agent: cloud_cost_optimizer
+model: claude
+status: idle
+capabilities: []

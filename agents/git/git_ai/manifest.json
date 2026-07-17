@@ -1,0 +1,12 @@
+{
+  "id": "git-ai",
+  "name": "Git AI",
+  "version": "1.0.0",
+  "role": "Git",
+  "model": "claude-sonnet-5",
+  "tools": [
+    "git"
+  ],
+  "permissions": [],
+  "dependencies": []
+}

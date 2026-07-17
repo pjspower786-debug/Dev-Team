@@ -1,0 +1,3 @@
+# new_feature.yaml — workflow template stub. Define steps here.
+name: new_feature
+steps: []

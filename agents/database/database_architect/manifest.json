@@ -1,0 +1,19 @@
+{
+  "id": "database-architect-ai",
+  "name": "Database Architect AI",
+  "version": "1.0.0",
+  "role": "Database Architect",
+  "model": "claude-sonnet-5",
+  "tools": [
+    "database",
+    "filesystem"
+  ],
+  "permissions": [],
+  "dependencies": [],
+  "capabilities": [
+    "mysql_schema",
+    "indexing",
+    "optimization",
+    "migrations"
+  ]
+}

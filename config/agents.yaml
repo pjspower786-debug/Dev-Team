@@ -1,0 +1,10 @@
+# Thin index only. Each agent's manifest.json (inside its own folder) is the
+# source of truth for capabilities, dependencies, model, and permissions —
+# task_router.py reads those directly at startup. This file just maps module
+# paths for import, so nothing here needs updating when an agent's capabilities change.
+
+agents:
+  backend_ai: agents.backend.backend_ai
+  frontend_ai: agents.frontend.frontend_ai
+  database_architect: agents.database.database_architect.database_architect
+  api_contract_ai: core.api_contract.api_contract

@@ -1,0 +1,4 @@
+agent: whatsapp_policy_ai
+model: claude
+status: idle
+capabilities: []

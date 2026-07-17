@@ -1,0 +1,10 @@
+{
+  "id": "cloud-cost-optimizer-ai",
+  "name": "Cloud Cost Optimizer AI",
+  "version": "1.0.0",
+  "role": "Cloud Cost Optimizer",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

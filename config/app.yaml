@@ -1,0 +1,11 @@
+platform:
+  name: "Dev Team (placeholder name — see IDENTITY.md)"
+  version: "3.0.0"
+  environment: development
+
+orchestrator:
+  parallel_execution: true
+  human_approval_required_for: [db_migration, security_change, payment_change, major_release]
+
+projects:
+  registry_path: ./projects

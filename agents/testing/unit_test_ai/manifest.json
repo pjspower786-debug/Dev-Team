@@ -1,0 +1,10 @@
+{
+  "id": "unit-test-ai",
+  "name": "Unit Test AI",
+  "version": "1.0.0",
+  "role": "Unit Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

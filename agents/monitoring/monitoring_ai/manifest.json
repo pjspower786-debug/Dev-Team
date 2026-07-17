@@ -1,0 +1,10 @@
+{
+  "id": "monitoring-ai",
+  "name": "Monitoring AI",
+  "version": "1.0.0",
+  "role": "Monitoring",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

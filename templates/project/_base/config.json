@@ -1,0 +1,19 @@
+{
+  "project_name": "REPLACE_ME",
+  "project_type": "generic",
+  "description": "Generic base template \u2014 copy this when no domain-specific template (hmis/school/hotel/vendorhub) fits.",
+  "created_from_template": "templates/project",
+  "stack": {
+    "backend": "Laravel",
+    "frontend": "React/Next.js",
+    "database": "MySQL",
+    "cloud": "digitalocean"
+  },
+  "compliance_profile": [],
+  "human_approval_required_for": [
+    "db_migration",
+    "security_change",
+    "payment_change",
+    "major_release"
+  ]
+}

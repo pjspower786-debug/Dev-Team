@@ -1,0 +1,10 @@
+{
+  "id": "ai-engineer-ai",
+  "name": "Ai Engineer AI",
+  "version": "1.0.0",
+  "role": "Ai Engineer",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

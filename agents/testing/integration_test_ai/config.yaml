@@ -1,0 +1,4 @@
+agent: integration_test_ai
+model: claude
+status: idle
+capabilities: []

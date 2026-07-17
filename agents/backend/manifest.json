@@ -1,0 +1,31 @@
+{
+  "id": "backend-ai",
+  "name": "Backend AI",
+  "version": "1.0.0",
+  "role": "Backend",
+  "model": "claude-sonnet-5",
+  "tools": [
+    "git",
+    "database",
+    "filesystem"
+  ],
+  "permissions": [],
+  "dependencies": [
+    "api-contract-ai",
+    "database-architect-ai"
+  ],
+  "capabilities": [
+    "laravel",
+    "rest_api",
+    "authentication",
+    "billing",
+    "inventory",
+    "crm",
+    "hrm",
+    "accounts",
+    "task_management",
+    "notifications",
+    "file_storage",
+    "search"
+  ]
+}

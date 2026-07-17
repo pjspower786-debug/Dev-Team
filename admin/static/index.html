@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dev Team — Admin</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-name">Dev Team</span>
+      <span class="brand-sub">admin</span>
+    </div>
+    <div class="project-select">
+      <label for="project">project</label>
+      <select id="project"></select>
+    </div>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="approvals">Approvals <span id="approvalBadge" class="badge hidden">0</span></button>
+    <button class="tab" data-tab="tasks">Tasks</button>
+    <button class="tab" data-tab="agents">Agents</button>
+    <button class="tab" data-tab="memory">Memory</button>
+  </nav>
+
+  <main>
+    <section id="panel-overview" class="panel active">
+      <div class="grid stats">
+        <div class="stat-card">
+          <div class="stat-label">total tasks</div>
+          <div class="stat-value" id="statTotal">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">pending approval</div>
+          <div class="stat-value amber" id="statPending">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">blocked</div>
+          <div class="stat-value red" id="statBlocked">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">shipped / approved</div>
+          <div class="stat-value teal" id="statDone">—</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">recent activity</div>
+        <div id="recentTasks" class="task-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-approvals" class="panel">
+      <div class="card">
+        <div class="card-header">pending approvals</div>
+        <div id="approvalsList" class="approval-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-tasks" class="panel">
+      <div class="card">
+        <div class="card-header">all tasks</div>
+        <div id="allTasks" class="task-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-agents" class="panel">
+      <div class="card">
+        <div class="card-header">agent registry</div>
+        <div id="agentsList" class="agent-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-memory" class="panel">
+      <div class="card">
+        <div class="card-header">project memory</div>
+        <pre id="memorySummary" class="memory-summary"></pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

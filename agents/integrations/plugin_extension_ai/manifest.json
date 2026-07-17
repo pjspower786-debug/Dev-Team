@@ -1,0 +1,10 @@
+{
+  "id": "plugin-extension-ai",
+  "name": "Plugin Extension AI",
+  "version": "1.0.0",
+  "role": "Plugin Extension",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

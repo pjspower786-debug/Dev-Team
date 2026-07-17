@@ -1,0 +1,27 @@
+{
+  "id": "frontend-ai",
+  "name": "Frontend AI",
+  "version": "1.0.0",
+  "role": "Frontend",
+  "model": "claude-sonnet-5",
+  "tools": [
+    "git",
+    "filesystem",
+    "mock_server"
+  ],
+  "permissions": [],
+  "dependencies": [
+    "api-contract-ai"
+  ],
+  "capabilities": [
+    "react",
+    "nextjs",
+    "tailwind",
+    "dashboards",
+    "forms",
+    "tables",
+    "charts",
+    "theming",
+    "responsive_design"
+  ]
+}

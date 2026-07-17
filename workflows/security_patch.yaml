@@ -1,0 +1,3 @@
+# security_patch.yaml — workflow template stub. Define steps here.
+name: security_patch
+steps: []

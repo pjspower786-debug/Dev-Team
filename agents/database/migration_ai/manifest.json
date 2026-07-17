@@ -1,0 +1,12 @@
+{
+  "id": "migration-ai",
+  "name": "Migration AI",
+  "version": "1.0.0",
+  "role": "Migration",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": [
+    "database-architect-ai"
+  ]
+}

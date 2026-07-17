@@ -1,0 +1,4 @@
+agent: gst_ai
+model: claude
+status: idle
+capabilities: []
