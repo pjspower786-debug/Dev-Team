@@ -1,0 +1,12 @@
+{
+  "id": "code-review-ai",
+  "name": "Code Review AI",
+  "version": "1.0.0",
+  "role": "Code Review",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": [
+    "security-test-ai"
+  ]
+}

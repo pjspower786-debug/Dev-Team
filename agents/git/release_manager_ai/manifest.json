@@ -1,0 +1,12 @@
+{
+  "id": "release-manager-ai",
+  "name": "Release Manager AI",
+  "version": "1.0.0",
+  "role": "Release Manager",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": [
+    "code-review-ai"
+  ]
+}

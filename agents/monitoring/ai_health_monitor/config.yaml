@@ -1,0 +1,4 @@
+agent: ai_health_monitor
+model: claude
+status: idle
+capabilities: []

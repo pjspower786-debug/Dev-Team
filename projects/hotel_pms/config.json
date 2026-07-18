@@ -1,0 +1,20 @@
+{
+  "project_name": "hotel_pms",
+  "project_type": "hotel",
+  "description": "Hotel PMS",
+  "created_from_template": "templates/project/hotel",
+  "stack": {
+    "backend": "Laravel",
+    "frontend": "React/Next.js",
+    "database": "MySQL",
+    "cloud": "digitalocean"
+  },
+  "compliance_profile": [],
+  "human_approval_required_for": [
+    "db_migration",
+    "security_change",
+    "payment_change",
+    "major_release"
+  ],
+  "cto_instance": "jain-cto-ai"
+}

@@ -1,0 +1,4 @@
+agent: code_review_ai
+model: claude
+status: idle
+capabilities: []

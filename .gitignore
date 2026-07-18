@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.db
+storage/*
+!storage/.gitkeep
+logs/*
+!logs/.gitkeep
+projects/*/logs/*
+# NOTE: projects/*/artifacts/* is intentionally NOT ignored — this is where
+# Backend AI / Frontend AI write generated code, and Git AI's entire job is
+# committing exactly those files. Ignoring them here silently broke that.
+.DS_Store
+*.egg-info/

@@ -1,0 +1,4 @@
+agent: apple_store_ai
+model: claude
+status: idle
+capabilities: []

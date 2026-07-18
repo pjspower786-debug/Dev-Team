@@ -1,0 +1,10 @@
+{
+  "id": "browser-test-ai",
+  "name": "Browser Test AI",
+  "version": "1.0.0",
+  "role": "Browser Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

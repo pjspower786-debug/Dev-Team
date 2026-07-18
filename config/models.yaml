@@ -1,0 +1,2 @@
+# Per-agent model overrides. Falls back to providers.yaml default_model if unset.
+overrides: {}

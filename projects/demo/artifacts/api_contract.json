@@ -1,0 +1,30 @@
+{
+  "project": "demo",
+  "title": "Demo API",
+  "version": "1.0.0",
+  "approved": true,
+  "approved_by": "founder",
+  "approved_at": 1784343670.6452293,
+  "endpoints": [
+    {
+      "path": "/hello",
+      "method": "GET",
+      "summary": "Return a friendly greeting",
+      "request_schema": null,
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "message"
+        ]
+      },
+      "example_response": {
+        "message": "Hello from the mock server"
+      }
+    }
+  ]
+}

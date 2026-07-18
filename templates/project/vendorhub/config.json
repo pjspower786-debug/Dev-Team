@@ -1,0 +1,19 @@
+{
+  "project_name": "REPLACE_ME_vendorhub",
+  "project_type": "vendorhub",
+  "description": "MC Vendor Hub-style vendor SaaS project",
+  "created_from_template": "templates/project/vendorhub",
+  "stack": {
+    "backend": "Laravel",
+    "frontend": "React/Next.js",
+    "database": "MySQL",
+    "cloud": "digitalocean"
+  },
+  "compliance_profile": [],
+  "human_approval_required_for": [
+    "db_migration",
+    "security_change",
+    "payment_change",
+    "major_release"
+  ]
+}

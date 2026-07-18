@@ -1,0 +1,10 @@
+{
+  "id": "apple-store-ai",
+  "name": "Apple Store AI",
+  "version": "1.0.0",
+  "role": "Apple Store",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

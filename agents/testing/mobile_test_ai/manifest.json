@@ -1,0 +1,10 @@
+{
+  "id": "mobile-test-ai",
+  "name": "Mobile Test AI",
+  "version": "1.0.0",
+  "role": "Mobile Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

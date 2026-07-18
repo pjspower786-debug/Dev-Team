@@ -1,0 +1,10 @@
+{
+  "id": "seo-ai",
+  "name": "Seo AI",
+  "version": "1.0.0",
+  "role": "Seo",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

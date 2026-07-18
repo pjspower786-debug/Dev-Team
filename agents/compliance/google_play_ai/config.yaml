@@ -1,0 +1,4 @@
+agent: google_play_ai
+model: claude
+status: idle
+capabilities: []

@@ -1,0 +1,4 @@
+agent: plugin_extension_ai
+model: claude
+status: idle
+capabilities: []

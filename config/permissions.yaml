@@ -1,0 +1,12 @@
+# Declarative permission config, enforced by core/common/permissions.py
+roles:
+  founder: ["*"]
+  cto_ai: ["approve_architecture", "assign_work", "read_all"]
+  backend_ai: ["read_api_contract", "write_backend_code", "commit_via_git_ai"]
+  frontend_ai: ["read_api_contract", "read_mock_server", "write_frontend_code", "commit_via_git_ai"]
+
+approval_gates:
+  - db_migration
+  - security_change
+  - payment_change
+  - major_release

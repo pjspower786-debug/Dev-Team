@@ -1,0 +1,10 @@
+{
+  "id": "ui-test-ai",
+  "name": "Ui Test AI",
+  "version": "1.0.0",
+  "role": "Ui Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

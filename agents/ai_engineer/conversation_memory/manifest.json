@@ -1,0 +1,10 @@
+{
+  "id": "conversation-memory-ai",
+  "name": "Conversation Memory AI",
+  "version": "1.0.0",
+  "role": "Conversation Memory",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

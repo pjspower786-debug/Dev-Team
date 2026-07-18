@@ -1,0 +1,10 @@
+{
+  "id": "feature-flag-ai",
+  "name": "Feature Flag AI",
+  "version": "1.0.0",
+  "role": "Feature Flag",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

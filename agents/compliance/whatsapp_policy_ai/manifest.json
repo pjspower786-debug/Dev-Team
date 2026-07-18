@@ -1,0 +1,10 @@
+{
+  "id": "whatsapp-policy-ai",
+  "name": "Whatsapp Policy AI",
+  "version": "1.0.0",
+  "role": "Whatsapp Policy",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

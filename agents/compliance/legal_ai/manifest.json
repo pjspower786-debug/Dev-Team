@@ -1,0 +1,10 @@
+{
+  "id": "legal-ai",
+  "name": "Legal AI",
+  "version": "1.0.0",
+  "role": "Legal",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

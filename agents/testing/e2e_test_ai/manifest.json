@@ -1,0 +1,10 @@
+{
+  "id": "e2e-test-ai",
+  "name": "E2e Test AI",
+  "version": "1.0.0",
+  "role": "E2e Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

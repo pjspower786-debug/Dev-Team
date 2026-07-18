@@ -1,0 +1,10 @@
+{
+  "id": "security-ai",
+  "name": "Security AI",
+  "version": "1.0.0",
+  "role": "Security",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

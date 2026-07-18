@@ -1,0 +1,10 @@
+{
+  "id": "uiux-ai",
+  "name": "Uiux AI",
+  "version": "1.0.0",
+  "role": "Uiux",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

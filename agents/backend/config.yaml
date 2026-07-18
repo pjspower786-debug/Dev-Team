@@ -1,0 +1,4 @@
+agent: backend_ai
+model: claude
+status: idle
+capabilities: []

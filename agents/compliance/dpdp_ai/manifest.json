@@ -1,0 +1,10 @@
+{
+  "id": "dpdp-ai",
+  "name": "Dpdp AI",
+  "version": "1.0.0",
+  "role": "Dpdp",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

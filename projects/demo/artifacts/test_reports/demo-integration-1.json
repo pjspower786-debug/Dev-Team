@@ -1,0 +1,24 @@
+{
+  "project": "demo",
+  "task_id": "demo-integration-1",
+  "endpoint": "GET /hello",
+  "passed": true,
+  "checks": [
+    {
+      "name": "contract_example_matches_own_schema",
+      "passed": true,
+      "detail": "example_response validates against response_schema"
+    },
+    {
+      "name": "backend_artifact_exists",
+      "passed": true,
+      "detail": "E:\\Mcdev\\dev-team\\dev-team\\projects\\demo\\artifacts\\backend\\get_hello.php"
+    },
+    {
+      "name": "frontend_artifact_exists",
+      "passed": true,
+      "detail": "E:\\Mcdev\\dev-team\\dev-team\\projects\\demo\\artifacts\\frontend\\Hello.jsx"
+    }
+  ],
+  "run_at": 1784343608.6987333
+}

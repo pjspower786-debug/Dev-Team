@@ -1,0 +1,4 @@
+agent: incident_response_ai
+model: claude
+status: idle
+capabilities: []

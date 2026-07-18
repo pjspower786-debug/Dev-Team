@@ -1,0 +1,10 @@
+{
+  "id": "google-play-ai",
+  "name": "Google Play AI",
+  "version": "1.0.0",
+  "role": "Google Play",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

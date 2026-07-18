@@ -1,0 +1,10 @@
+{
+  "id": "documentation-ai",
+  "name": "Documentation AI",
+  "version": "1.0.0",
+  "role": "Documentation",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

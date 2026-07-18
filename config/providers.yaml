@@ -1,0 +1,15 @@
+providers:
+  claude:
+    module: providers.claude
+    default_model: claude-sonnet-5
+  openai:
+    module: providers.openai
+    default_model: gpt-5
+  gemini:
+    module: providers.gemini
+    default_model: gemini-2.5-pro
+  ollama:
+    module: providers.ollama
+    default_model: llama3
+  openrouter:
+    module: providers.openrouter

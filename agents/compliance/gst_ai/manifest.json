@@ -1,0 +1,10 @@
+{
+  "id": "gst-ai",
+  "name": "Gst AI",
+  "version": "1.0.0",
+  "role": "Gst",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

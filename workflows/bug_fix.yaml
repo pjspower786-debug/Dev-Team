@@ -1,0 +1,3 @@
+# bug_fix.yaml — workflow template stub. Define steps here.
+name: bug_fix
+steps: []

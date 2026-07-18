@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dev Team — Admin</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-name">Dev Team</span>
+      <span class="brand-sub">admin</span>
+    </div>
+    <div class="project-select">
+      <label for="project">project</label>
+      <select id="project"></select>
+    </div>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="approvals">Approvals <span id="approvalBadge" class="badge hidden">0</span></button>
+    <button class="tab" data-tab="tasks">Tasks</button>
+    <button class="tab" data-tab="chat">Chat</button>
+    <button class="tab" data-tab="projects">Projects</button>
+    <button class="tab" data-tab="agents">Agents</button>
+    <button class="tab" data-tab="memory">Memory</button>
+  </nav>
+
+  <main>
+    <section id="panel-overview" class="panel active">
+      <div class="grid stats">
+        <div class="stat-card">
+          <div class="stat-label">total tasks</div>
+          <div class="stat-value" id="statTotal">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">pending approval</div>
+          <div class="stat-value amber" id="statPending">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">blocked</div>
+          <div class="stat-value red" id="statBlocked">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">shipped / approved</div>
+          <div class="stat-value teal" id="statDone">—</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">recent activity</div>
+        <div id="recentTasks" class="task-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-approvals" class="panel">
+      <div class="card">
+        <div class="card-header">pending approvals</div>
+        <div id="approvalsList" class="approval-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-tasks" class="panel">
+      <div class="card">
+        <div class="card-header">all tasks</div>
+        <div id="allTasks" class="task-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-chat" class="panel">
+      <div class="card chat-card">
+        <div class="card-header">
+          chat with <span id="chatCtoName">CTO AI</span>
+          <button id="finalizeBtn" class="action approve chat-finalize">Finalize &amp; Request Approval</button>
+        </div>
+        <div id="chatMessages" class="chat-messages"></div>
+        <div class="chat-input-row">
+          <input id="chatInput" type="text" placeholder="Describe a feature, ask a question..." autocomplete="off">
+          <button id="chatSendBtn" class="action approve">Send</button>
+        </div>
+        <div class="chat-hint">
+          This talks to the project's assigned CTO AI (Jain, for My Chitti projects) with full project memory as context.
+          Nothing here auto-generates code — click "Finalize" to compile the conversation into one spec document and
+          send it for approval. Approving it does not, by itself, trigger a build — see USER_MANUAL.md.
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-projects" class="panel">
+      <div class="card">
+        <div class="card-header">create a new project</div>
+        <div class="project-form">
+          <input id="newProjectName" type="text" placeholder="project_name">
+          <select id="newProjectTemplate"></select>
+          <button id="createProjectBtn" class="action approve">Create</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 12px;">
+        <div class="card-header">import a project</div>
+        <div class="project-form">
+          <input id="importProjectName" type="text" placeholder="new_project_name">
+          <input id="importProjectFile" type="file" accept=".zip">
+          <button id="importProjectBtn" class="action">Import</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 12px;">
+        <div class="card-header">existing projects</div>
+        <div id="projectsList" class="project-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-agents" class="panel">
+      <div class="card">
+        <div class="card-header">agent registry</div>
+        <div id="agentsList" class="agent-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-memory" class="panel">
+      <div class="card">
+        <div class="card-header">project memory</div>
+        <pre id="memorySummary" class="memory-summary"></pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

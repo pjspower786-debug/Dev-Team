@@ -1,0 +1,24 @@
+{
+  "id": "api-contract-ai",
+  "name": "API Contract AI",
+  "version": "1.0.0",
+  "role": "API Contract",
+  "model": "claude-sonnet-5",
+  "tools": [
+    "filesystem",
+    "mock_server"
+  ],
+  "permissions": [
+    "read_project",
+    "write_api_spec"
+  ],
+  "dependencies": [
+    "database-architect-ai"
+  ],
+  "capabilities": [
+    "openapi_spec",
+    "swagger",
+    "contract_validation",
+    "mock_server"
+  ]
+}

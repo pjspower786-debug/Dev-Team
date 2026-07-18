@@ -1,0 +1,10 @@
+{
+  "id": "feedback-ai",
+  "name": "Feedback AI",
+  "version": "1.0.0",
+  "role": "Feedback",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

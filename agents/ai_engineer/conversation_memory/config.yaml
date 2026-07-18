@@ -1,0 +1,4 @@
+agent: conversation_memory
+model: claude
+status: idle
+capabilities: []

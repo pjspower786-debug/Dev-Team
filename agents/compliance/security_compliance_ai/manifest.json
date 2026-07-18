@@ -1,0 +1,10 @@
+{
+  "id": "security-compliance-ai",
+  "name": "Security Compliance AI",
+  "version": "1.0.0",
+  "role": "Security Compliance",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

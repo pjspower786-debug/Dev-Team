@@ -1,0 +1,4 @@
+agent: feature_flag_ai
+model: claude
+status: idle
+capabilities: []

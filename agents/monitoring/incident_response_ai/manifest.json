@@ -1,0 +1,10 @@
+{
+  "id": "incident-response-ai",
+  "name": "Incident Response AI",
+  "version": "1.0.0",
+  "role": "Incident Response",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

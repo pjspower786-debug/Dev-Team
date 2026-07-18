@@ -1,0 +1,10 @@
+{
+  "id": "load-test-ai",
+  "name": "Load Test AI",
+  "version": "1.0.0",
+  "role": "Load Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": []
+}

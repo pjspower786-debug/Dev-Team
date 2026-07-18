@@ -1,0 +1,12 @@
+{
+  "id": "security-test-ai",
+  "name": "Security Test AI",
+  "version": "1.0.0",
+  "role": "Security Test",
+  "model": "claude-sonnet-5",
+  "tools": [],
+  "permissions": [],
+  "dependencies": [
+    "integration-test-ai"
+  ]
+}

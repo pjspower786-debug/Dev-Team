@@ -1,0 +1,12 @@
+{
+  "task_id": "demo-contract-v1",
+  "project": "demo",
+  "state": "approved",
+  "updated_at": 1784343670.676178,
+  "satisfies_flag": [
+    "api_contract_approved",
+    "mock_server_ready"
+  ],
+  "approved_by": "founder",
+  "artifact": "projects\\demo\\artifacts\\api_contract.json"
+}

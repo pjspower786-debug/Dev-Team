@@ -1,0 +1,8 @@
+{
+  "task_id": "demo-integration-1",
+  "project": "demo",
+  "state": "approved",
+  "updated_at": 1784343608.7295878,
+  "satisfies_flag": "integration_testing_complete",
+  "report_path": "E:\\Mcdev\\dev-team\\dev-team\\projects\\demo\\artifacts\\test_reports\\demo-integration-1.json"
+}
